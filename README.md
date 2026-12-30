@@ -2,9 +2,9 @@
 
 **A messy pile in. Answers you can check.**
 
-[![Watch the 54-second film: agreed 9.60, billed 10.18](assets/film.jpg)](https://yousufagha.github.io/pile-showcase/paperwork-desk.mp4)
+[![Watch the film: agreed 9.60, billed 10.18](assets/film.jpg)](https://yousufagha.github.io/pile-showcase/paperwork-desk.mp4)
 
-**[Watch the film](https://yousufagha.github.io/pile-showcase/paperwork-desk.mp4)** (54 seconds) · **[Try the live demo](https://yousufagha.github.io/pile-showcase/)** (UAE) · [India version](https://yousufagha.github.io/pile-showcase/in/) · by [Yousuf Agha](https://yousufagha.github.io)
+**[Watch the film](https://yousufagha.github.io/pile-showcase/paperwork-desk.mp4)** · **[Try the live demo](https://yousufagha.github.io/pile-showcase/)** (UAE) · [India version](https://yousufagha.github.io/pile-showcase/in/) · by [Yousuf Agha](https://yousufagha.github.io)
 
 **The problem:** files in every format that should agree with each other, and somebody checking them by hand. This is how I solved it, shown on supplier paperwork: orders, deliveries, invoices and payments go in, and out comes what is still owed on every order, plus the few items that need a person.
 
