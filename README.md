@@ -2,7 +2,7 @@
 
 **Checks every supplier bill against the order and the delivery.**
 
-[![Watch the film: agreed 9.60, billed 10.18](assets/film.jpg)](https://yousufagha.github.io/pile-showcase/paperwork-desk.mp4)
+[![Watch the film: ordered at 9.60, billed at 10.18](assets/cover-play.jpg)](https://yousufagha.github.io/pile-showcase/paperwork-desk.mp4)
 
 **[Watch the film](https://yousufagha.github.io/pile-showcase/paperwork-desk.mp4)** · **[Try the live demo](https://yousufagha.github.io/pile-showcase/)** (UAE) · [India version](https://yousufagha.github.io/pile-showcase/in/) · by [Yousuf Agha](https://yousufagha.github.io)
 
