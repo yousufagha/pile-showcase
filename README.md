@@ -1,10 +1,14 @@
 # Paperwork Desk
 
-**Supplier paperwork, reconciled.** Drop in a pile of purchase orders, delivery dockets, invoices, credit notes, statements and remittances, in any format. Get back, for every order, what is still owed and the few items that need a person.
+**A messy pile in. Answers you can check.**
 
-**Live demo:** [UAE (AED, VAT)](https://yousufagha.github.io/pile-showcase/) · [India (INR, GST)](https://yousufagha.github.io/pile-showcase/in/)
+[![Watch the 54-second film: agreed 9.60, billed 10.18](assets/film.jpg)](https://yousufagha.github.io/pile-showcase/paperwork-desk.mp4)
 
-![The demo's simple view: one-line result, money owed, and every order on a board by stage](assets/simple-view.png)
+**[Watch the film](https://yousufagha.github.io/pile-showcase/paperwork-desk.mp4)** (54 seconds) · **[Try the live demo](https://yousufagha.github.io/pile-showcase/)** (UAE) · [India version](https://yousufagha.github.io/pile-showcase/in/) · by [Yousuf Agha](https://yousufagha.github.io)
+
+**The problem:** files in every format that should agree with each other, and somebody checking them by hand. This is how I solved it, shown on supplier paperwork: orders, deliveries, invoices and payments go in, and out comes what is still owed on every order, plus the few items that need a person.
+
+**The rule:** AI reads. It never decides.
 
 All companies, documents and figures in the demo are invented.
 
@@ -25,7 +29,7 @@ Anything that does not reconcile becomes an exception, explained in plain words 
 Open the [demo](https://yousufagha.github.io/pile-showcase/) and press **Walk me through it**.
 
 1. **Drop in the pile.** 72 files: PDFs, spreadsheets, emails, e-invoices, photos. No sorting, no naming rules. Each file is sorted by what it says.
-2. **Every value has evidence.** A value is taken only where it is printed next to its label, then the totals and VAT are checked. Nothing is guessed.
+2. **Every value has evidence.** No evidence, no value. Then the totals and VAT are checked.
 3. **Where every order is.** Each purchase order sits on a board by stage, showing what is still owed on it.
 4. **Only what needs a person.** Anything that does not reconcile becomes a card with the money at stake and a suggested fix.
 5. **The result.** The share of bills needing a person, week by week. In the demo, 6 of 18 bills need a person; the rest matched on their own.
@@ -52,10 +56,14 @@ flowchart LR
 
 ## The rules it keeps
 
-- **The model reads; it never decides.** An AI model is used only to read photos and scans. Every match, sum, link and verdict is ordinary code that can be audited line by line.
-- **Nothing is guessed.** A value is accepted only with evidence: printed next to its label, matched to the supplier list, a structured e-invoice field, or, for a photo, read the same by two different models. Anything else is left blank or held for review.
+- **AI reads. It never decides.** A model is used only to read photos and scans. Every match, sum, link and verdict is ordinary code that can be audited line by line.
+- **No evidence, no value.** A value is accepted only with evidence: printed next to its label, matched to the supplier list, a structured e-invoice field, or, for a photo, read the same by two different models. Anything else is left blank or held for review.
 - **Every decision is kept.** Approvals, rejections and tolerance rules are recorded with who made them and when.
 - **Nothing is posted.** It proposes balanced journal entries for the accounting package; a person posts them.
+
+## What went wrong first
+
+The first run on Indian invoices accepted 34 wrong values: it took the rate in "CGST 9%" as an amount of money. I fixed the reader, not the test files. After the fix it accepted 504 values, none wrong.
 
 ## Results so far
 
@@ -88,6 +96,8 @@ A trial link reads your own files and shows the same page for them: choose your 
 
 ## Built with
 
-Python 3.12 as a plain library with a command line, so it can sit inside a host system whatever its stack: pdfplumber and pypdf for PDFs, openpyxl, python-docx and lxml for the other formats, SQLite for the document ledger, Flask for the upload link. 193 tests. The demo is one self-contained HTML page; its only outside request is for web fonts.
+Python 3.12 as a plain library with a command line, so it can sit inside a host system whatever its stack: pdfplumber and pypdf for PDFs, openpyxl, python-docx and lxml for the other formats, SQLite for the document ledger, Flask for the upload link. 193 tests. The demo is one self-contained HTML page; its only outside requests are for web fonts and the film.
+
+The film was made with the open-source [launch-video skill](https://github.com/SiddDevZ/launch-video-skill), and its music is original, written in code.
 
 This repository holds the demo only; the module's source is private.
