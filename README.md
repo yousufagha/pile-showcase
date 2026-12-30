@@ -1,12 +1,25 @@
 # Paperwork Desk
 
-**A messy pile in. Answers you can check.**
+**Checks every supplier bill against the order and the delivery.**
 
 [![Watch the film: agreed 9.60, billed 10.18](assets/film.jpg)](https://yousufagha.github.io/pile-showcase/paperwork-desk.mp4)
 
 **[Watch the film](https://yousufagha.github.io/pile-showcase/paperwork-desk.mp4)** · **[Try the live demo](https://yousufagha.github.io/pile-showcase/)** (UAE) · [India version](https://yousufagha.github.io/pile-showcase/in/) · by [Yousuf Agha](https://yousufagha.github.io)
 
-**The problem:** files in every format that should agree with each other, and somebody checking them by hand. This is how I solved it, shown on supplier paperwork: orders, deliveries, invoices and payments go in, and out comes what is still owed on every order, plus the few items that need a person.
+## What it is for
+
+When a company buys something, it leaves papers behind: the order, the delivery note, the supplier's bill and the payment. They should agree. They arrive weeks apart, from different people, as PDFs, spreadsheets, emails and photos. When nobody compares them, the company pays the wrong price, or pays for goods that never came.
+
+One purchase from the demo:
+
+| Paper | What it says |
+|---|---|
+| The order | 800 bolts at 9.60 |
+| The delivery note | 800 arrived |
+| The bill | 800 bolts at **10.18** |
+| **Paperwork Desk** | **Held: AED 464 too much. A person decides.** |
+
+The demo runs a whole month of these for an invented steel company: 72 files, 22 orders, 18 bills. 12 bills cleared without anyone, and 6 went to a person.
 
 **The rule:** AI reads. It never decides.
 
